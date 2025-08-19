@@ -32,34 +32,18 @@ An extensive archive of newspaper and magazine clippings, this collection is the
 ## About the Indexing Progress
 
 The periodical collection currently holds around 1200+ volumes of magazines. As of now, the progress is as follows: 
-<div style="display: flex; justify-content: center; align-items: center; height: 1vh;">
-  <table style="width: 60%; border-collapse: collapse; font-family: sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-    <thead>
-      <tr style="background-color: #f2f2f2;">
-        <th style="border: 1px solid #ddd; padding: 12px; text-align: left;">Category</th>
-        <th style="border: 1px solid #ddd; padding: 12px; text-align: right;">Number of Issues</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="border: 1px solid #ddd; padding: 12px;">Total number of Issues</td>
-        <td style="border: 1px solid #ddd; padding: 12px; text-align: right;">1200</td>
-      </tr>
-      <tr>
-        <td style="border: 1px solid #ddd; padding: 12px;">Total number of INDEXED</td>
-        <td style="border: 1px solid #ddd; padding: 12px; text-align: right;">2</td>
-      </tr>
-      <tr>
-        <td style="border: 1px solid #ddd; padding: 12px;">Total number of CATALOGUED</td>
-        <td style="border: 1px solid #ddd; padding: 12px; text-align: right;">3</td>
-      </tr>
-      <tr>
-        <td style="border: 1px solid #ddd; padding: 12px;">Date Updated</td>
-        <td style="border: 1px solid #ddd; padding: 12px; text-align: right;">2025-06-10</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+
+#### Teddy Co Collection
+
+No. of Magazines = 769 volumes;
+
+No. of Magazines Volumes Cataloged = 8 [issues](https://periodicals.vercel.app/browse.html#Issue%20Record)  ;
+
+No. of Magazines Volumes Indexed = 3 issues (Percent Completion = 0.39%) (as of August 19, 2025)
+   * [UPFI-PER-2025-00001 - Cinemaya: The Asian Film Quarterly, 2003, 59, no. 1 [Issue]](https://periodicals.vercel.app/browse.html#Cinemaya%3A%20The%20Asian%20Film%20Quarterly%2C%20Vol.%2059%2C%20no.%201%20(Summer%202003))
+   * [UPFI-PER-2025-00002 - Asian Trash Cinema, Vol. 1, no. 5 (1994)](https://periodicals.vercel.app/browse.html#Asian%20Trash%20Cinema%2C%20Vol.%201%2C%20no.%205%20(1994))
+   * [UPFI-PER-2025-00003 - Cinemaya: The Asian Film Quarterly, Vol. 38, no. 1 (Autumn 1997)](https://periodicals.vercel.app/browse.html#Cinemaya%3A%20The%20Asian%20Film%20Quarterly%2C%20Vol.%2038%2C%20no.%201%20(Autumn%201997))
+
 
 
 <!-- IMPORTANT!!! DELETE this comment and the include below when you are finished editing this page for your collection. The include below introduces about page features. They will show up on your collection's about page until you delete it.  -->
