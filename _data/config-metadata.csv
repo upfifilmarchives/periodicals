@@ -3,7 +3,8 @@ source_heading,Source Heading,true
 identifier,Accession Number,
 article_identifier, Article Identifier,
 title,Issue/Article Title,
-creator,Article Author/Issue Publisher,true,
+creator,Article Author,true,
+publisher,Issue Publisher,true,
 periodical_name,Periodical Name,true
 periodical_type, Periodical Type,true,
 volume, Volume No.,
@@ -28,5 +29,9 @@ link,Link to Issue,,true
 type,Type,
 format,Format,
 availability, Accessible via external online repository?,
+copies, Number of Issues Available,
 link_external,External Link,,true
 access_conditions,How to Access,
+citation1cmos,Cite this issue/article using CMOS 18th ed (Notes-Bibliography),
+citation2apa,Cite this issue/article using APA 7th ed,
+citation3mla,Cite this issue/article using MLA,
