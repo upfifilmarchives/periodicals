@@ -55,7 +55,7 @@ An extensive archive of newspaper and magazine clippings, this collection is the
 ## STEP-BY-STEP Procedure for Accessing Film Periodicals
 
 ### 1. Identify the Periodical
-* Visit: UPFI Film Periodical Index [https://periodicals.vercel.app/]
+* Visit: UPFI Film Periodical Index (https://periodicals.vercel.app/)
 * Search: Use the search bar to find specific titles, subjects, or keywords.
 Note: Record the title, issue, and location (e.g., "Teddy co periodical collection section").
 
@@ -64,8 +64,10 @@ Note: Record the title, issue, and location (e.g., "Teddy co periodical collecti
 * Submit: Send the form to the UPFI Film Archives & Library at least 2 working days in advance.
 
 ### 3. Visit the Reading Room
+* Location: The UPFI Film Archives and Library is located at the 2F Ishmael Bernal Gallery, UPFI Film Center, Osmeña Road, UP Diliman, Quezon City.
 * Bring: A valid UP ID or government-issued ID.
 * Check-in: Report to the reading room staff upon arrival.
+* Library hours: Monday to Friday: 8AM to 5PM. 
 
 ### 4. Access Materials On-Site
 * Use: All periodicals must be read on-site; borrowing is not permitted.
