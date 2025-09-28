@@ -7,7 +7,8 @@ source,,true
 title,,,true,Title
 date,,,true,Year of Publication
 creator,,,true,Author
-description,,,true,
+publisher,,,true,
+abstract,,,true,
 subject,,,true,Subject
 location,,,true,
 periodical_name,,,true,
