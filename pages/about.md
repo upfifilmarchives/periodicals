@@ -29,7 +29,7 @@ This is the Institute’s core periodical collection, composed of scholarly film
 ### UPFI News Clippings
 An extensive archive of newspaper and magazine clippings, this collection is the result of active documentation of film-related news, articles, and features from the establishment of the UPFI Film Center in 1976 to the present. It provides a chronological view of Philippine cinema’s development as seen through mainstream and alternative press coverage.
 
-## How to Access the Film Periodicals
+## Access Policy for UPFI Film Periodicals
 
 ### Who Can Access
 * UPFI / UP System students, faculty, and staff: full reading room access.
@@ -51,6 +51,29 @@ An extensive archive of newspaper and magazine clippings, this collection is the
 ### Copying / Reproduction
 * Photocopying or scanning requires staff approval.
 * Some fragile or restricted issues may not be reproduced.
+
+## STEP-BY-STEP Procedure for Accessing Film Periodicals
+
+### 1. Identify the Periodical
+* Visit: UPFI Film Periodical Index [https://periodicals.vercel.app/]
+* Search: Use the search bar to find specific titles, subjects, or keywords.
+Note: Record the title, issue, and location (e.g., "Teddy co periodical collection section").
+
+### 2. Submit an Access Request
+* Complete: Fill out the Access Request Form <insert link> with the periodical details and your research purpose.
+* Submit: Send the form to the UPFI Film Archives & Library at least 2 working days in advance.
+
+### 3. Visit the Reading Room
+* Bring: A valid UP ID or government-issued ID.
+* Check-in: Report to the reading room staff upon arrival.
+
+### 4. Access Materials On-Site
+* Use: All periodicals must be read on-site; borrowing is not permitted.
+* Handle: Follow handling guidelines provided by staff to ensure preservation.
+
+### 5. Copying/Reproduction
+* Request: Obtain prior approval from staff for any copying or reproduction.
+* Restrictions: Some materials may not be available for reproduction due to preservation concerns.
 
 ## About the Indexing Progress
 
