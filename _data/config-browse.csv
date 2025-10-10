@@ -1,7 +1,7 @@
 field,display_name,btn,hidden,sort_name
 creator,Author,,,
 date,Year Published,,,Year
-identifier,ID,,true,Accession Number
+identifier,ID,,,Accession Number
 source_heading,,true,,
 record_level,,true,,
 source,,true
