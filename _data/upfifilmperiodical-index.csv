@@ -1,4 +1,4 @@
-objectid,filename,youtubeid,vimeoid,identifier,record_level,source,periodical_name,periodical_type,volume,month,issue_number,date,contents,article_identifier,source_heading,title,creator,creator_last name,creator_first name,creator_combined,2nd name,publisher,pages,,nature1_heading,nature2_heading,abstract,language,biographical_heading,corporate_name_heading,film_description_heading,TV_description_heading,subject,indexing_history,link,type,format,availability,copies,link_external,access_conditions,rightsstatement,location,citation1cmos,citation2apa,citation3mla
+objectid,filename,youtubeid,vimeoid,identifier,record_level,source,periodical_name,periodical_type,volume,month,issue_number,date,contents,article_identifier,source_heading,title,creator,creator_last name,creator_first name,creator_combined,2nd name,publisher,pages,,nature1_heading,nature2_heading,abstract,language,biographical_heading,corporate_name_heading,film_description_heading,TV_description_heading,subject,indexing_history,link,type,format,availability,copies,link_external,access_conditions,rightsstatement,location,citation,citation2apa,citation3mla
 upfiperiod_000001,/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0001.jpg?raw=true,,,UPFI-PER-2025-00001,Issue Record,Teddy Co Collection,Cinemaya: The Asian Film Quarterly,Magazine,59,Summer,1,2003,"<ol>
   <li><strong>Editorial</strong> by Aruna Vasudev, p. 1</li>
   <li><strong>Okinawa: In Japan and Out of It</strong> [Article] by Inuhiko Yomota, pp. 4–11</li>
@@ -44,7 +44,31 @@ upfiperiod_000002,/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_
 </style>
 
 <div class=""citation"">
-  Inuhiko Yomota, “Okinawa: In Japan and Out of It,” <em>Cinemaya: The Asian Film Quarterly</em> 59, no. 1 (Summer 2003): <strong>&lt;insert page number&gt;</strong>.
+<p><strong><i>The Chicago Manual of Style (CMOS) 18th edition (Notes-Bibliography):</i></strong></p>
+
+<!-- First full note -->
+<i>Notes citation</i><br>
+<p><sup>1</sup>Inuhiko Yomota, “Okinawa: In Japan and Out of It,” <em>Cinemaya: The Asian Film Quarterly</em> 59, no. 1 (Summer 2003): 4-11.</p>
+<p><sup>2</sup>Yomota, “Okinawa: In Japan and Out of It,” 6.</p>
+
+<p><i>Bibliography Entry</i></p>
+<p>Yomota, Inuhiko. “Okinawa: In Japan and Out of It.” <em>Cinemaya: The Asian Film Quarterly</em> 59, no. 1 (Summer 2003): 4-11.</p>
+
+<p><strong><i>APA 7th Edition:</i></strong></p>
+<p><i>In-text citation (parenthetical):</i> (Yomota, 2003)</p>
+<p><i>In-text citation (narrative):</i> Yomota (2003)</p>
+
+<p><i>Reference List Entry</i></p>
+<p>Yomota, I. (2003). Okinawa: In Japan and out of it. <em>Cinemaya: The Asian Film Quarterly, 59</em>(1), 4–11.</p>
+
+<p><strong><i>MLA 9th Edition:</i></strong></p>
+
+<!-- In-text citation -->
+<p><i>In-text citation:</i> (Yomota 6).</p>
+
+<!-- Works Cited entry -->
+<p><i>Works Cited Entry</i></p>
+<p>Yomota, Inuhiko. “Okinawa: In Japan and Out of It.” <em>Cinemaya: The Asian Film Quarterly</em>, vol. 59, no. 1, Summer 2003, pp. 4-11.</p>
 </div>",,
 upfiperiod_000003,/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0002.jpg?raw=true,,,,Article Record,Teddy Co Collection,,,,,,2003,,UPFI-PER-2025-00001.001,"Cinemaya: The Asian Film Quarterly, Vol. 59, no. 1 (Summer 2003)",Editorial.,"Vasudev, Aruna",Vasudev,Aruna,Aruna Vasudev,,Network for the Promotion of Asian Cinema (NETPAC),p. 1 (1 p),,ED Editorial,C Credits,,eng,"NUGROHO, GARIN (F Film); ACHNAS, NAN TRIVENI (F Film); RAHARDJO, SLAMET (F Film); HAKIM, CHRISTINE (F Film); DHIEN, TJOET NHA (G Generic); YOMOTA, INUHIKO (W Writer); ZHUANGZHUANG, TIAN (F Film); DJAROT, EROS (F Film)",NETWORK FOR THE PROMOTION OF ASIAN CINEMA (F Film),"LEAF ON A PILLOW (ID, Garin Nugroho, 1998); WHISPERING SANDS (ID, Nan Triveni Achnas, 2001)",,SOUTH EAST ASIAN COUNTRIES; SOCIALIST REPUBLIC OF VIETNAM,2025-06-05 (Created & Indexed; A. Mendizabal),https://upfifilmarchives.github.io/periodicals/item.html?id=upfiperiod_000001,Image;StillImage,image/jpg,No. Physical magazine available at the UPFI Film Archives and Library.,1,,Open for research access (on-site basis only) at the UPFI Film Archives & Library.,http://rightsstatements.org/vocab/InC-EDU/1.0/,Teddy Co Periodical Collection Section,"Aruna Vasudev, “Editorial,” <em>Cinemaya: The Asian Film Quarterly</em> 59, no. 1 (Summer 2003): &lt;insert page number&gt;.<br>",,
 upfiperiod_000004,/objects/Cinemaya%20Vol59%20with%20Watermark/Cinemaya%20Vol59_0012-0015.jpg?raw=true,,,,Article Record,Teddy Co Collection,,,,,,2003,,UPFI-PER-2025-00001.003,"Cinemaya: The Asian Film Quarterly, Vol. 59, no. 1 (Summer 2003)","Christine Hakim... The Star, The Woman. [Article]","Achnas, Nan Triveni",Achnas,Nan Triveni,Nan Triveni Achnas,,Network for the Promotion of Asian Cinema (NETPAC),pp. 12-15 (4 p),,A Article,IL Illustration(s),This article is the nature of Achnas' personal impressions of Indonesian actress Christine Hakim.,eng,"NUGROHO, GARIN (F Film); ACHNAS, NAN TRIVENI (F Film); RAHARDJO, SLAMET (F Film); HAKIM, CHRISTINE (F Film); DHIEN, TJOET NHA (G Generic); DJAROT, EROS (F Film); KARYA, TEGUH (F Film); SYUMANDJAYA (F Film)",JAKARTA INSTITUTE OF THE ARTS (F Film),"FIRST LOVE (ID, Teguh Karya, 1975); LEAF ON A PILLOW (ID, Garin Nugroho, 1998); WHISPERING SANDS (ID, Nan Triveni Achnas, 2001); SHARP PEBBLES (ID, Syumandjaya, 1984)",,CHARACTER ACTORS; FEMALE FILM WORKERS; SOUTH EAST ASIAN COUNTRIES; PRODUCERS; POPULAR CULTURE AND THE CINEMA,2025-06-05 (Created & Indexed; A. Mendizabal),https://upfifilmarchives.github.io/periodicals/item.html?id=upfiperiod_000001,Image;StillImage,image/jpg,No. Physical magazine available at the UPFI Film Archives and Library.,1,,Open for research access (on-site basis only) at the UPFI Film Archives & Library.,http://rightsstatements.org/vocab/InC-EDU/1.0/,Teddy Co Periodical Collection Section,"Nan Triveni Achnas, “Christine Hakim... The Star, The Woman,” <em>Cinemaya: The Asian Film Quarterly</em> 59, no. 1 (Summer 2003): &lt;insert page number&gt;.<br>",,
