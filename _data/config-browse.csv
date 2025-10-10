@@ -1,11 +1,11 @@
 field,display_name,btn,hidden,sort_name
-creator, Creator,,,
-date,Year,,,Year
+creator,Author,,,
+date,Year Published,,,Year
+identifier,ID,,true,Accession Number
 source_heading,,true,,
 record_level,,true,,
 source,,true
 title,,,true,Title
-date,,,true,Year of Publication
 creator,,,true,Author
 publisher,,,true,
 abstract,,,true,
@@ -20,5 +20,5 @@ biographical_heading,,,true,
 corporate_name_heading,,,true,
 film_description_heading,,,true,
 TV_description_heading,,,true,
-identifier,,,true,Accession Number
 article_identifier,,,true,Article Number
+contents,,,true,
