@@ -4,6 +4,6 @@
 */
 #item-metadata dl {
     display: grid;
-    grid-template-columns: 35% 65%;
+    grid-template-columns: 1fr 2fr;
     gap: 0 1em;
 }
