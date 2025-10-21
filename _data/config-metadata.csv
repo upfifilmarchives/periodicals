@@ -1,7 +1,7 @@
 field,display_name,browse_link,external_link
 source_heading,Source Heading,true
-identifier,Accession Number,
 record_level, Record Level,true,
+identifier,Accession Number,
 article_identifier, Article Identifier,
 title,Issue/Article Title,
 creator,Article Author,true,
