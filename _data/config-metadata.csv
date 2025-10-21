@@ -1,6 +1,7 @@
 field,display_name,browse_link,external_link
 source_heading,Source Heading,true
 identifier,Accession Number,
+record_level, Record Level,true,
 article_identifier, Article Identifier,
 title,Issue/Article Title,
 creator,Article Author,true,
@@ -13,7 +14,6 @@ issue_number,Issue No.,
 date, Year Published,
 contents,Issue Contents,
 pages, Pages,
-record_level, Record Level,true,
 source, Source Collection,true,
 nature1_heading,Article Type,true,
 nature2_heading,Article Contents,true,
