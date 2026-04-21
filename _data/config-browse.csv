@@ -14,6 +14,7 @@ subject,,,true,Subject
 location,,,true,
 periodical_name,,,true,
 periodical_type,,,true,
+indexing_history,,,true,
 creator,,,true,
 nature1_heading,,,true,
 nature2_heading,,,true,
